@@ -1,3 +1,14 @@
 /.idea/
-node_modules
 /.vscode/
+/out/
+/target/
+/data/raw/
+/web/node_modules/
+/web/dist/
+*.class
+
+# private / heavy: personal chat export + data derived from it, trained model weights
+/chat.txt
+/src/main/resources/friend-conversations.txt
+/models/
+/web/node_modules/

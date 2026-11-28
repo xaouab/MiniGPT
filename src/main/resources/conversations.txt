@@ -1,0 +1,440 @@
+# Original synthetic conversational corpus.
+# One line is one short training sequence.
+salam labas?
+salam labas alik?
+salam kifach nta?
+salam ana bikhir.
+salam chno akhbar?
+salam nharek mabrouk.
+salam wach kolchi mzyan?
+salam ana hna ila bghiti chi haja.
+salam daba ghadi nbda.
+salam khassni nswlk.
+salam kayn chi waqt?
+salam merci bzaf.
+salam hadi fikra zwina.
+salam n9dro nhadro chwiya.
+salam wach katfhamni?
+salam ana mhtaj mosaada.
+salam fin ghadi?
+salam fin nta daba?
+salam ach kadir daba?
+salam bghit net3lm chwiya.
+ach kadir?
+ach kadir daba?
+ach kayn lyoum?
+ach bghiti ndir?
+ach n9dro naklo?
+ach gal lik?
+ach smiti?
+ach kat9ra?
+ach khassk?
+ach wa9e3?
+ach bghiti tchreb?
+ach ra2yk?
+ach ban lik?
+ach khbar service?
+ach khbar l9raya?
+ach khbar dar?
+ach men wa9t ghadi tji?
+ach n9dro nbedlo?
+ach khasna nchriw?
+ach hwa lplan?
+fin ghadi?
+fin nta?
+fin hiya lma7atta?
+fin l9it dakchi?
+fin bghiti tmchi?
+fin khassni nstennak?
+fin ghadi nta w ana?
+fin l9ahwa?
+fin kayn lmatjar?
+fin kantla9aw?
+fin n9dro njlso?
+fin mcha telephone?
+fin kayn parking?
+fin ghadi daba?
+fin hna f lmadina?
+fin drti lktab?
+fin bghiti takol?
+fin nbdaw?
+fin khassna nwaslo?
+fin kayn lhal?
+kifach nta?
+kifach dayr?
+kifach daz nharek?
+kifach n9der n3awnk?
+kifach nbdaw had lproject?
+kifach kan lfilm?
+kifach kant lkhdma?
+kifach kat7ss daba?
+kifach nsol7 hadchi?
+kifach bghitiha tkon?
+kifach n9dro n9smo lkhidma?
+kifach t3lmti hadchi?
+kifach ghadi tmchi?
+kifach kan tadrib?
+kifach ndir bach nfhem?
+kifach kayban lik lcode?
+kifach nktbo had lfikra?
+kifach nsaybo lmodel?
+kifach n9raw data?
+kifach ntestiw?
+ana bikhir.
+ana mzyan lhamdullah.
+ana daba f ddar.
+ana khdam daba.
+ana kan9ra chwiya.
+ana bghit nrtah.
+ana bghit coffee.
+ana bghit nkhrej.
+ana bghit nsma3 fikrtek.
+ana m3ak.
+ana mafhemtch mzian.
+ana fahmt daba.
+ana ghadi nji mn b3d.
+ana kanstennak.
+ana 3ndi soual.
+ana 3ndi fikra.
+ana 3ndi mochkil sghir.
+ana n9der n3awnk.
+ana bghit solution basit.
+ana baghi nt3lm.
+nti kifach?
+nta kifach?
+wach nta bikhir?
+wach nti bikhir?
+wach kolchi mzyan?
+wach t9der t3awni?
+wach nbdaw daba?
+wach kayn chi mochkil?
+wach bghiti tea?
+wach bghiti coffee?
+wach had lfikra mzyana?
+wach nkmlo ghdda?
+wach twslti?
+wach sm3tini?
+wach t9der t3awd?
+wach t9der tsift liya?
+wach daba waqt monasib?
+wach khasna nbdlo plan?
+wach n9dro nkhdmo m3a b3d?
+wach katban lik sahla?
+la bas.
+la machi daba.
+la ma kayn mochkil.
+la ma fhemtch.
+la khallina mn b3d.
+la safi chokran.
+la hadchi bzaf.
+la n9dro nsaheloha.
+la kanbghi nbdaw mn lowel.
+la ma 3ndich waqt daba.
+iyyeh bikhir.
+iyyeh ana m3ak.
+iyyeh fikra mzyana.
+iyyeh nbdaw daba.
+iyyeh ghadi nji.
+iyyeh sm3tek.
+iyyeh fhmt.
+iyyeh sir 3la had tari9.
+iyyeh bghit n9ra kter.
+iyyeh n9dro n9smo lkhidma.
+good morning how are you?
+good morning i am doing well.
+good morning what is the plan today?
+good morning let us start slowly.
+good afternoon how is your day?
+good afternoon i finished the task.
+good afternoon do you have a minute?
+good evening how was work?
+good evening i am a little tired.
+good evening let us review the plan.
+hello how are you?
+hello i am fine.
+hello what are you working on?
+hello can you help me?
+hello i have a question.
+hello that sounds good.
+hello let us talk about it.
+hello i need a small favor.
+hello thanks for waiting.
+hello i am ready now.
+how are you?
+how are you today?
+how are things?
+how was your morning?
+how was your afternoon?
+how was the meeting?
+how is the project going?
+how can i help?
+how should we start?
+how do you feel about this?
+i am good thanks.
+i am doing well.
+i am a bit tired.
+i am almost done.
+i am learning slowly.
+i am trying to understand.
+i am happy with the result.
+i am not sure yet.
+i am ready to continue.
+i am here if you need me.
+what are you doing?
+what do you mean?
+what should we do next?
+what is the main problem?
+what is your idea?
+what did you learn?
+what happened yesterday?
+what time works for you?
+what do you want to build?
+what can we improve?
+i want to learn.
+i want to practice.
+i want to build a model.
+i want to make it better.
+i want to understand the code.
+i want to ask something.
+i want to go outside.
+i want to drink coffee.
+i want to finish this today.
+i want to keep it simple.
+can you help me?
+can you explain this?
+can you repeat that?
+can you check the code?
+can you make it simpler?
+can you show an example?
+can you wait a second?
+can you send the plan?
+can you test it now?
+can you fix the bug?
+yes i can help.
+yes that works.
+yes i understand.
+yes let us continue.
+yes this is better.
+yes i agree.
+yes that makes sense.
+yes we can try.
+yes give me a minute.
+yes i will check.
+no problem.
+no worries.
+no i do not think so.
+no that is not clear.
+no let us wait.
+no we should simplify it.
+no i need more context.
+no it is too late.
+no this output is wrong.
+no the idea is still useful.
+thanks for your help.
+thanks that helped.
+thanks i understand now.
+thanks for explaining.
+thanks for checking.
+thanks for your patience.
+thanks i will try it.
+thanks that is enough.
+thanks see you later.
+thanks let us continue tomorrow.
+please explain slowly.
+please make it simple.
+please give me an example.
+please check this file.
+please wait a moment.
+please write it clearly.
+please show the command.
+please fix the structure.
+please keep the code clean.
+please train the model.
+the plan looks good.
+the code is cleaner now.
+the model is small.
+the dataset is simple.
+the output is improving.
+the error is clear.
+the command works.
+the build succeeded.
+the training started.
+the result is better.
+let us start.
+let us continue.
+let us test it.
+let us fix it.
+let us make it smaller.
+let us make it generic.
+let us try another prompt.
+let us read the file.
+let us train for more epochs.
+let us stop here.
+maybe later.
+maybe this is enough.
+maybe we need more data.
+maybe the model is too small.
+maybe the learning rate is high.
+maybe the prompt is unclear.
+maybe we should split the task.
+maybe we can improve it tomorrow.
+maybe use a bigger context.
+maybe keep it simple.
+today i learned something new.
+today we fixed the project.
+today the build works.
+today i want to practice.
+today feels productive.
+today i need focus.
+today we can train the model.
+today the plan is clear.
+today i will write notes.
+today is a good day.
+tomorrow we can continue.
+tomorrow i will review it.
+tomorrow let us test more.
+tomorrow we can add examples.
+tomorrow i have more time.
+tomorrow the model may improve.
+tomorrow we can clean the code.
+tomorrow we can make charts.
+tomorrow i will ask again.
+tomorrow sounds good.
+sir b chwiya.
+sir 3la had tari9.
+sir daba ila bghiti.
+sir m3a had lplan.
+sir 9ra lfile.
+sir jreb lcommand.
+sir chouf lresult.
+sir sahlha.
+sir n9dro nrj3o mn b3d.
+sir hadchi mzyan.
+khassna nbdaw mn data.
+khassna n9raw lcode.
+khassna ntestiw model.
+khassna n9smo problem.
+khassna nktbo plan.
+khassna nzido examples.
+khassna n9llo bugs.
+khassna ndiro build.
+khassna n7afdo 3la simplicity.
+khassna nfahmo architecture.
+hadchi mzyan.
+hadchi mazal khaso khdma.
+hadchi kayban sahl.
+hadchi kayban m3a9d.
+hadchi ghadi ykhdem.
+hadchi ma khdamch.
+hadchi khaso test.
+hadchi fih fikra zwina.
+hadchi n9dro n7snoh.
+hadchi howa lmochkil.
+the user says salam and the assistant answers labas.
+the user asks ach kadir and the assistant answers kan9ra code.
+the user asks fin ghadi and the assistant answers ghadi lproject.
+the user asks how are you and the assistant answers i am good.
+the user asks can you help and the assistant answers yes.
+the user asks what next and the assistant answers test the code.
+the user asks explain and the assistant answers slowly and clearly.
+the user asks build and the assistant answers with a command.
+the user asks train and the assistant answers with data.
+the user asks fix and the assistant answers with changes.
+assistant says i can help you.
+assistant says let us inspect the project.
+assistant says the model needs data.
+assistant says the build passed.
+assistant says the loss is going down.
+assistant says the vocabulary is growing.
+assistant says the prompt is short.
+assistant says the output needs training.
+assistant says the structure is cleaner.
+assistant says the next step is testing.
+user says i am confused.
+assistant says no problem we can slow down.
+user says why is this hard?
+assistant says because the model learns from patterns.
+user says make it simple.
+assistant says we can use a smaller command.
+user says use maven.
+assistant says maven is installed now.
+user says train it.
+assistant says i added a corpus.
+do you want coffee?
+i want coffee please.
+do you want tea?
+i want tea please.
+do you want water?
+i want water please.
+are you ready?
+yes i am ready.
+are you busy?
+not too busy.
+are you free later?
+yes later is fine.
+are you coming?
+yes i am coming.
+are you staying?
+yes i will stay.
+where are you going?
+i am going home.
+where is the file?
+the file is in resources.
+where is the code?
+the code is in source.
+where is the model?
+the model is in models.
+where is the bug?
+the bug is in the logic.
+where should we start?
+start with the data.
+when do we train?
+we train after loading data.
+when do we test?
+we test after compile.
+when do we stop?
+we stop when loss is stable.
+when can we continue?
+we can continue tomorrow.
+when is it ready?
+it is ready after build success.
+why does it fail?
+it fails because the path is wrong.
+why does it learn slowly?
+it learns slowly because it is tiny.
+why add more data?
+more data gives more patterns.
+why use maven?
+maven makes build commands simple.
+why use java?
+java keeps it simple and portable.
+make the training data friendly.
+make the model reusable.
+make the folders clear.
+make the code generic.
+make the command easy.
+make the examples small.
+make the response direct.
+make the bug visible.
+make the test pass.
+make the dataset bigger.
+this conversation is useful.
+this model is educational.
+this project is growing.
+this dataset is synthetic.
+this command is simple.
+this output is expected.
+this prompt is short.
+this answer is clear.
+this code is reusable.
+this training will take time.
+we can improve the tokenizer later.
+we can save the model later.
+we can add batching later.
+we can add sampling later.
+we can add temperature later.
+we can add more languages later.
+we can add validation later.
+we can add tests later.
+we can add serialization later.
+we can add a real corpus later.
